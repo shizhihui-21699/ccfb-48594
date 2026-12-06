@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Java / Maven / 构建产物
+target/
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+
